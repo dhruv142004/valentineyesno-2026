@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kupu, Will You Be My Valentine?</title>
+  <link rel="stylesheet" href="valentinedesign.css" />
+</head>
+<body>
+
+  <!-- subtle background hearts -->
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="story-card" aria-label="Valentine page for Krupali">
+
+      <header class="story-top">
+        <div class="pill">Long-distance edition ✈️💗</div>
+        <div class="names">Dhruv → Kupu</div>
+      </header>
+
+      <section class="hero">
+        <div class="heart" aria-hidden="true"></div>
+        <h1>Kupu, will you be my Valentine? 💌</h1>
+        <p class="subtitle">
+          We may be far, but you’re always the closest thing to my heart.
+        </p>
+      </section>
+
+      <section class="block">
+        <h2>Us, in my favorite memories 📸</h2>
+        <p class="small">Replace these with your photos anytime.</p>
+
+        <div class="photo-grid">
+          <img class="photo" src="kupu2.jpg" alt="Us 1">
+          <img class="photo" src="kupu3.jpg" alt="Us 2">
+          <img class="photo" src="kupu4.jpg" alt="Us 3">
+        </div>
+        
+      </section>
+
+      <section class="block note">
+        <h2>A message for you, Kupu ❤️</h2>
+        <p>
+          Hey love, it’s Dhruv.<br><br>
+          I know we’re doing this from a distance, but I still want to make you feel
+          loved, chosen, and special—because you are.<br><br>
+          I’m grateful for you—your kindness, your support, your smile, and the way you
+          make even normal days feel meaningful.<br><br>
+          So… will you be my Valentine this year? 💖
+        </p>
+      </section>
+
+      <section class="block">
+        <h2>One Song for You 🎵</h2>
+
+        <a class="link-card" href="https://youtu.be/cNGjD0VG4R8?si=FnrJ-_CHnvNsn3v6" target="_blank" rel="noreferrer">
+          <div class="link-left">
+            <div class="dot"></div>
+            <div>
+              <div class="link-title">Tap to open the song</div>
+              <div class="link-sub">YouTube link here</div>
+            </div>
+          </div>
+          <div class="link-right">↗</div>
+        </a>
+      </section>
+
+      <section class="block">
+        <h2>Open when… 💌</h2>
+        <div class="chips">
+          <button class="chip" data-note="miss" type="button">…you miss me</button>
+          <button class="chip" data-note="sad" type="button">…you’re having a hard day</button>
+          <button class="chip" data-note="smile" type="button">…you want to smile</button>
+        </div>
+        <div class="openwhen" id="openwhenBox">Tap a note above ✨</div>
+      </section>
+
+      <section class="block">
+        <div class="buttons" id="buttons">
+          <button class="btn yes" id="yesBtn" type="button">Yes 💖</button>
+          <button class="btn no" id="noBtn" type="button">No 🙃</button>
+        </div>
+        <p class="hint" id="hint">Try clicking “No” 😄</p>
+      </section>
+
+      <footer class="footer">
+        Made with ❤️ by <strong>Dhruv</strong> for <strong>Kupu</strong>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div class="overlay hidden" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <h2 id="modalTitle">Yayyy Kupu!! 🥰</h2>
+      <p class="modal-text">One sweet message each 💌</p>
+
+      
+
+      <div class="modal-actions">
+        <button class="btn yes" id="closeBtn" type="button">Close 💞</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="yesnovday.js"></script>
+</body>
+</html>
